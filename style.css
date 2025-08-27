@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f5f5f5;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.card {
+  width: 100px;
+  height: 100px;
+  background: #333;
+  color: #fff;
+  font-size: 2em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+.card.flipped {
+  background: #839a99;
+  cursor: default;
+}
+
+.hidden {
+  display: none;
+}
+
+#result {
+  margin-top: 20px;
+}
+
+#submitBtn{
+    padding: 20px 30px;
+    border-radius: 50px;
+    border: none;
+    background: #494949;
+    color: #fff;
+    cursor: pointer;
+    font-size: 20px;
+    transition: all 0.2s ease-in-out;
+}
+
+#submitBtn:hover {
+background: #333;
+}
+
+.star {
+  color: gold;       
+  font-size: 30px;    
+  margin: 0 3px;     
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3); 
+}
+
+#rating{
+    align-items: center;
+}
+
